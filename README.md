@@ -55,8 +55,9 @@ La evaluación priorizó métricas de error relativo para medir el desvío porce
 ├── requirements.txt           # Dependencias del proyecto
 └── README.md                  # Documentación del repositorio
 
-## 📁 Lynk a la app y el colab
+---
 
-https://airbnb-precios-app-hs4larci4fcoettitwampb.streamlit.app/
+## 🔗 Enlaces del Proyecto
 
-https://drive.google.com/file/d/1_0tj1mpT8g7dRc8Z7_EIDG2Vo38GY83n/view?usp=sharing
+[![Streamlit App](https://img.shields.io/badge/Streamlit-Abrir_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://airbnb-precios-app-hs4larci4fcoettitwampb.streamlit.app/)
+[![Google Colab](https://img.shields.io/badge/Google_Colab-Ver_Notebook-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://drive.google.com/file/d/1_0tj1mpT8g7dRc8Z7_EIDG2Vo38GY83n/view?usp=sharing)
