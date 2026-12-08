@@ -54,3 +54,9 @@ La evaluación priorizó métricas de error relativo para medir el desvío porce
 │   └── Implementacion.ipynb   # Notebook con EDA, entrenamiento, evaluación y empaquetado
 ├── requirements.txt           # Dependencias del proyecto
 └── README.md                  # Documentación del repositorio
+
+## 📁 Lynk a la app y el colab
+
+https://airbnb-precios-app-hs4larci4fcoettitwampb.streamlit.app/
+
+https://drive.google.com/file/d/1_0tj1mpT8g7dRc8Z7_EIDG2Vo38GY83n/view?usp=sharing
