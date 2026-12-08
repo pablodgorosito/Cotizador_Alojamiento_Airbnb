@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+lightgbm
+scikit-optimize
+fairlearn
+mlflow
+comet_ml
